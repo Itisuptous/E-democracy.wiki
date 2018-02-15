@@ -1,5 +1,4 @@
-**E-DEMOCRACY**
-
+### E-DEMOCRACY
 `David, Triin, Marta, Daniel, Yan`
 
 ***
@@ -15,26 +14,26 @@ There are a few European projects that we found to see how they are developed.
 
 ***
 
-**_ What kind of data needs to be collected by the application and what kind of user input would be required?_**
+ What kind of data needs to be collected by the application and what kind of user input would be required?
 
 *  Select a proposed project and vote
 *  Create a project 
 
 ***
 
-**__What kinds of devices/platforms would you target? Is it a mobile application, a web app, or a combination of multiple interfaces?__**
+**What kinds of devices/platforms would you target? Is it a mobile application, a web app, or a combination of multiple interfaces?**
 
 We will focus on a mobile app.
 
 ***
 
-**_How would you process the collected input? What would you do with the data your application gathers?_**
+**How would you process the collected input? What would you do with the data your application gathers?**
 
 The votes for the project would be counted, so the city administration would be able to see how the voting is proceeding by monitoring it.
 
 ***
 
-**_What kind of output would you provide to users and what form would it assume?_**
+**What kind of output would you provide to users and what form would it assume?**
 
 The voting  would lead to selection of a project.The idea is to notify the targeted users when the voting is happening in the place where they live, so they would take part in it
 

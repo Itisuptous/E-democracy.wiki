@@ -1,1 +1,1 @@
-![concept map](https://edemocracytlu.files.wordpress.com/2018/02/edemocracy_concept_map1.png?w=809)
+![concept map](https://edemocracytlu.files.wordpress.com/2018/02/concept_map_2_0.jpg?w=809)

@@ -1,1 +1,1 @@
-![Application Map](https://edemocracytlu.files.wordpress.com/2018/02/edemocracy_map.png?w=809)
+![Application Map](https://edemocracytlu.files.wordpress.com/2018/02/map_2_0.png?w=809)
